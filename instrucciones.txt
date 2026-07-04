@@ -1,0 +1,7 @@
+como ejecutar:
+1.	Extraer el archivo .zip del proyecto o clonar el repositorio desde GitHub.
+2.	Abrir el IDE de preferencia y seleccionar la opción "Abrir Proyecto" (Open Project). Navegar hasta la carpeta descomprimida RottenTomatoesPCs.
+3.	Desplegar el árbol del proyecto en el explorador de archivos del IDE y navegar hasta el paquete interfaz.
+4.	Localizar el archivo AppGUI.java.
+5.	Hacer clic derecho sobre AppGUI.java y seleccionar "Run File".
+6.	La aplicación generará automáticamente un directorio local /data en la raíz del proyecto durante la ejecución para realizar la persistencia de datos (usuarios, inventario y exportación de reseñas a .txt).
